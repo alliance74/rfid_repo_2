@@ -4,6 +4,8 @@ from flask_socketio import SocketIO
 import paho.mqtt.client as mqtt
 import json
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 socketio = SocketIO(app, cors_allowed_origins="*")
 
